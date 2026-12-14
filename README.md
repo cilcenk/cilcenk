@@ -2,9 +2,29 @@
 
 **Vice President, Site Reliability Engineering at [Akbank](https://www.akbank.com).** I lead SRE teams and care about reliable container platforms, observability, infrastructure automation and delivery pipelines.
 
+## Featured writing
+
+**[Akbank: OpenTelemetry across an on-premises banking platform](https://opentelemetry.io/docs/guidance/reference-implementations/akbank/)** · opentelemetry.io, December 2026
+
+An OpenTelemetry reference implementation: how a bank instruments more than 1,000 services and 20,000 production pods on disconnected, on-premises OpenShift and Kubernetes, at billions of spans per day. It covers the SDK and Collector setup, the architecture, sampling and data governance, real configuration, and the lessons we would pass on. Written with [Emrullah Cirit](https://github.com/emrullahcirit) and [Atıl Sensalduz](https://github.com/atilsensalduz).
+
 ## What I'm building
 
 **[Coremetry](https://github.com/cosretr/coremetry)** — an open-source, OpenTelemetry-native APM. Traces, metrics, logs, profiles and RUM on ClickHouse, behind a single Go binary, with SRE-perspective dashboards (Golden Signals, RED, USE) out of the box. Designed for billion-span-per-day production workloads and deployed on Kubernetes via Helm, from a local development cluster to multi-node production.
+
+[![Release](https://img.shields.io/github/v/tag/cosretr/coremetry?sort=semver&label=release)](https://github.com/cosretr/coremetry/tags)
+[![Commits](https://img.shields.io/github/commit-activity/t/cosretr/coremetry?label=commits)](https://github.com/cosretr/coremetry/commits/main)
+[![Commit activity](https://img.shields.io/github/commit-activity/m/cosretr/coremetry?label=activity)](https://github.com/cosretr/coremetry/pulse)
+[![Last commit](https://img.shields.io/github/last-commit/cosretr/coremetry)](https://github.com/cosretr/coremetry/commits/main)
+[![Stars](https://img.shields.io/github/stars/cosretr/coremetry?style=flat)](https://github.com/cosretr/coremetry/stargazers)
+[![License](https://img.shields.io/github/license/cosretr/coremetry)](https://github.com/cosretr/coremetry/blob/main/LICENSE)
+
+## Open source contributions
+
+**[OpenTelemetry](https://opentelemetry.io)**
+
+- **Docs** — the Akbank reference implementation above ([opentelemetry.io#12236](https://github.com/open-telemetry/opentelemetry.io/pull/12236), merged).
+- **Collector contrib** — reported that the adaptive tail sampling processor truncates a non-integer `sampling_percentage` ([#54335](https://github.com/open-telemetry/opentelemetry-collector-contrib/issues/54335)) and opened the fix ([#54377](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/54377), in review).
 
 ## What I work with
 
@@ -28,11 +48,6 @@
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat&logo=jenkins&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=cilcenk&show_icons=true&hide_border=true" alt="GitHub stats" height="150" />
-  <img src="https://streak-stats.demolab.com?user=cilcenk&hide_border=true" alt="GitHub contribution streak" height="150" />
-</p>
 
 ## Get in touch
 
